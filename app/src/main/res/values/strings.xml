@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Czerwiec 2022</string>
+    <string name="title">Domek w górach</string>
+    <string name="likesCounter">0 polubień</string>
+    <string name="desc">Odwiedź komfortowy domek w Sudetach, blisko do szlaków turystycznych</string>
+    <string name="likeBtn">POLUB</string>
+    <string name="deleteBtn">USUŃ</string>
+    <string name="saveBtn">ZAPISZ</string>
+    <string name="descTitle">Opis</string>
+</resources>
